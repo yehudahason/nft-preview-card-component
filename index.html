@@ -1,33 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Preview Equilibrium #3429, an NFT from the Equilibrium collection." />
+    <meta name="author" content="Yehuda Hason" />
+    <title>Equilibrium #3429 | NFT preview card</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <article class="nft-card" aria-labelledby="nft-title">
+        <a class="nft-card__artwork" href="./images/image-equilibrium.jpg">
+          <img class="nft-card__image" src="./images/image-equilibrium.jpg" alt="Equilibrium #3429 artwork: a glowing, translucent cube floating over a blue surface" width="604" height="604" />
+          <span class="nft-card__overlay" aria-hidden="true">
+            <img src="./images/icon-view.svg" alt="" width="48" height="48" />
+          </span>
+        </a>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | NFT preview card component</title>
+        <h1 class="nft-card__title" id="nft-title">
+          <a href="./images/image-equilibrium.jpg">Equilibrium #3429</a>
+        </h1>
+        <p class="nft-card__description">
+          Our Equilibrium collection promotes balance and calm.
+        </p>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+        <div class="nft-card__details">
+          <p class="nft-card__price">
+            <img src="./images/icon-ethereum.svg" alt="" width="11" height="18" />
+            <span>0.041 ETH</span>
+          </p>
+          <p class="nft-card__time">
+            <img src="./images/icon-clock.svg" alt="" width="16" height="16" />
+            <span>3 days left</span>
+          </p>
+        </div>
 
-  Equilibrium #3429
-
-  Our Equilibrium collection promotes balance and calm.
-
-  0.041 ETH
-  3 days left
-  
-  Creation of Jules Wyvern
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+        <footer class="nft-card__creator">
+          <img class="nft-card__avatar" src="./images/image-avatar.png" alt="" width="33" height="33" />
+          <p><span>Creation of</span> <a href="./images/image-avatar.png" aria-label="View Jules Wyvern's portrait">Jules Wyvern</a></p>
+        </footer>
+      </article>
+    </main>
+    <footer class="site-footer">
+      Coded by <a href="https://github.com/yehudahason">Yehuda Hason</a>.
+    </footer>
+  </body>
 </html>
